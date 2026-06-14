@@ -1,5 +1,11 @@
 __pycache__/
 *.pyc
 *.pyo
+.pytest_cache/
 .env
 *.env
+*.log
+last_request.json
+last_oai_request.json
+bridge_model_audit_*.json
+bridge_model_audit_*.md
